@@ -1,0 +1,9 @@
+app = "event-bot-little-frog-7501"
+primary_region = "ams"
+
+[build]
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory = "1gb"
